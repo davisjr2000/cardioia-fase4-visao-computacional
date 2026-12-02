@@ -1,6 +1,13 @@
 # CardioIA, Fase 4: Relatório de Pré-processamento e Classificação
 
-**Integrantes:** _preencher nomes e RMs_
+**Integrantes:**
+
+| Nome | RM |
+|---|---|
+| Guilherme Paes Barreto Didier Garcia | RM568457 |
+| Davis Roberto | RM567941 |
+| Guilherme Chan | RM567722 |
+| Deivid Paula da Silva Oliveira | RM566752 |
 
 ## 1. Objetivo
 
